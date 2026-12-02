@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# macOS
+.DS_Store
+
+# LinkedIn carousel assets (kept local, not published)
+carousel/
+
+# LinkedIn post drafts (kept local, not published)
+linkedin_post*.md

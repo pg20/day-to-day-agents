@@ -1,0 +1,282 @@
+{
+  "summary": {
+    "model": "gpt-oss-csv",
+    "runs": 14,
+    "accuracy": 0.9285714285714286,
+    "runs_with_errors": 3,
+    "recovered_and_correct": 3,
+    "self_corrections": 4,
+    "median_seconds": 45.099999999999994,
+    "cases": [
+      {
+        "question": "What was total revenue by region? Which region is top?",
+        "numbers": [
+          237065.25,
+          230303.85,
+          201563.94,
+          188030.07
+        ],
+        "contains": [],
+        "first_of": [
+          [
+            "North",
+            "South",
+            "West",
+            "East"
+          ],
+          "North"
+        ]
+      },
+      {
+        "question": "Which month of 2025 had the highest revenue, and how much was it?",
+        "numbers": [
+          97244.06
+        ],
+        "contains": [
+          "October"
+        ],
+        "first_of": null
+      },
+      {
+        "question": "Which product has the highest revenue per unit in the Online channel?",
+        "numbers": [],
+        "contains": [],
+        "first_of": [
+          [
+            "Headset",
+            "Keyboard",
+            "Laptop",
+            "Monitor",
+            "Webcam"
+          ],
+          "Laptop"
+        ]
+      },
+      {
+        "question": "How many orders are missing a revenue value?",
+        "numbers": [
+          6
+        ],
+        "contains": [],
+        "first_of": null
+      },
+      {
+        "question": "How many Laptop units were sold in the South region?",
+        "numbers": [
+          110.0
+        ],
+        "contains": [],
+        "first_of": null
+      },
+      {
+        "question": "Which sales channel brought in the most revenue in Q4 2025 (October to December), and how much?",
+        "numbers": [
+          126116.07
+        ],
+        "contains": [],
+        "first_of": [
+          [
+            "Online",
+            "Partner",
+            "Retail"
+          ],
+          "Online"
+        ]
+      },
+      {
+        "question": "What is the total revenue across all orders?",
+        "numbers": [
+          856963.11
+        ],
+        "contains": [],
+        "first_of": null
+      }
+    ]
+  },
+  "rows": [
+    {
+      "q": 1,
+      "run": 1,
+      "question": "What was total revenue by region? Which region is top?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 3,
+      "errors": 1,
+      "self_corrections": 1,
+      "seconds": 47.8,
+      "stop_reason": "end_turn",
+      "answer": "**Total revenue by region**\n\n| Region | Total revenue |\n|--------|---------------|\n| North  | $237,065.25 |\n| South  | $230,303.85 |\n| West   | $201,563.94 |\n| East   | $188,030.07 |\n\n**Top region**: **North**.\n\n*Data cleaning steps that affected the result:*  \n- Region names were stripped of surrounding whitespace and converted to title case (e.g., \u201c south\u201d, \u201cSOUTH \u201d \u2192 \u201cSouth\u201d).  \n- Revenue values were cleaned of the dollar sign and any commas, then cast to numeric (rows with missing or non\u2011numeric revenue were dropped)."
+    },
+    {
+      "q": 1,
+      "run": 2,
+      "question": "What was total revenue by region? Which region is top?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 5,
+      "errors": 2,
+      "self_corrections": 2,
+      "seconds": 38.4,
+      "stop_reason": "end_turn",
+      "answer": "**Total revenue by region**\n\n| Region | Total revenue |\n|--------|---------------|\n| East   | $188,030.07   |\n| North  | $237,065.25   |\n| South  | $230,303.85   |\n| West   | $201,563.94   |\n\n**Top\u2011performing region:** **North** \u2013 $237,065.25 in revenue.  \n\n*Data cleaning performed:*  \n- Removed the \u201c$\u201d sign and any commas from the *Revenue ($)* column and converted it to numeric.  \n- Stripped leading/trailing whitespace and title\u2011cased the *Region* values so that \u201c east\u201d, \u201cEAST \u201d, and \u201cEast\u201d were treated as the same group."
+    },
+    {
+      "q": 2,
+      "run": 1,
+      "question": "Which month of 2025 had the highest revenue, and how much was it?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 33.3,
+      "stop_reason": "end_turn",
+      "answer": "**Highest\u2011revenue month in 2025**\n\n| Month | Revenue |\n|-------|---------|\n| October | **$97,244.06** |\n\nThe calculation converted the `Revenue ($)` column from text (e.g., `$735.33`) to numeric, removed the six missing revenue entries, parsed `Order Date` to a datetime, and summed the revenue for each month of 2025. October had the largest total revenue of $97,244.06."
+    },
+    {
+      "q": 2,
+      "run": 2,
+      "question": "Which month of 2025 had the highest revenue, and how much was it?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 53.8,
+      "stop_reason": "end_turn",
+      "answer": "**October\u202f2025** generated the highest revenue for the year, totaling **$97,244.06**.  \n\n*Data cleaning steps used:*  \n- Stripped the \u201c$\u201d symbol and commas from the **Revenue ($)** column and converted it to numeric.  \n- Parsed **Order Date** to datetime, extracted the month, and summed revenue by month.  \n\n(If you need a visual comparison of monthly revenue, let me know and I can plot it.)"
+    },
+    {
+      "q": 3,
+      "run": 1,
+      "question": "Which product has the highest revenue per unit in the Online channel?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 3,
+      "errors": 1,
+      "self_corrections": 1,
+      "seconds": 105.0,
+      "stop_reason": "end_turn",
+      "answer": "**Product with the highest average revenue per unit in the Online channel**\n\n| Product | Avg. Revenue per unit |\n|---------|-----------------------|\n| Laptop  | **$1,255.28** |\n\n*Data cleaning:*  \n- Removed the dollar sign and commas from the *Revenue ($)* column and converted it to numeric.  \n- Excluded rows where either *Units* or *Revenue* were missing.  \n\nThe result comes from averaging the revenue\u2011per\u2011unit metric for all Online\u2011channel orders per product."
+    },
+    {
+      "q": 3,
+      "run": 2,
+      "question": "Which product has the highest revenue per unit in the Online channel?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 4,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 130.6,
+      "stop_reason": "end_turn",
+      "answer": "**Product with the highest revenue per unit in the Online channel**\n\n| Product | Highest revenue per unit |\n|---------|--------------------------|\n| Laptop  | **$1,656.95** |\n\n*How we got this:*\n\n1. Cleaned the numeric columns  \n   * Converted **Units** to numeric (removed any stray characters).  \n   * Converted **Revenue ($)** to numeric by stripping `$` and commas.  \n2. Filtered rows where **Channel** == \u201cOnline\u201d.  \n3. Calculated revenue per unit (`Revenue / Units`) for each transaction.  \n4. Identified the maximum value among those rows \u2013 it belongs to a \u201cLaptop\u201d order with $1,656.95 per unit.\n\n(If you\u2019d prefer the *average* revenue per unit per product, \u201cLaptop\u201d would be $1,255.28.)"
+    },
+    {
+      "q": 4,
+      "run": 1,
+      "question": "How many orders are missing a revenue value?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 42.4,
+      "stop_reason": "end_turn",
+      "answer": "**Missing revenue values**\n\n- **6 orders** have no revenue recorded (the \u201cRevenue ($)\u201d field is either blank or `NaN`)."
+    },
+    {
+      "q": 4,
+      "run": 2,
+      "question": "How many orders are missing a revenue value?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 27.8,
+      "stop_reason": "end_turn",
+      "answer": "**Answer**\n\nThere are **6 orders** that do not have a revenue value recorded in the dataset.  \n\nThese rows appear as `NaN` in the \u201cRevenue ($)\u201d column. No additional data cleaning was required to obtain this count."
+    },
+    {
+      "q": 5,
+      "run": 1,
+      "question": "How many Laptop units were sold in the South region?",
+      "passed": false,
+      "problems": [
+        "missing number 110.0"
+      ],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 33.8,
+      "stop_reason": "end_turn",
+      "answer": "The **South** region sold **94 laptop units** in total."
+    },
+    {
+      "q": 5,
+      "run": 2,
+      "question": "How many Laptop units were sold in the South region?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 3,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 52.5,
+      "stop_reason": "end_turn",
+      "answer": "**Laptop units sold in the South region:**  \n$110$ units.\n\n*Data cleaning:* The `Region` column contained stray spaces and inconsistent capitalization (e.g., \u201c south\u201d, \u201cSOUTH \u201d). I stripped whitespace and converted to title case before filtering, which did not drop any rows."
+    },
+    {
+      "q": 6,
+      "run": 1,
+      "question": "Which sales channel brought in the most revenue in Q4 2025 (October to December), and how much?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 54.0,
+      "stop_reason": "end_turn",
+      "answer": "**Q4\u202f2025 (October\u2013December)**  \n| Sales channel | Revenue |\n|---------------|---------|\n| **Online**    | **$126,116.07** |\n| Retail        | $84,303.18 |\n| Partner       | $44,631.13 |\n\n*The \u201cRevenue ($)\u201d column was cleaned by stripping the dollar sign and commas before converting to numeric values. No rows were dropped; the totals are from all records dated between 2025\u201110\u201101 and 2025\u201112\u201131.*"
+    },
+    {
+      "q": 6,
+      "run": 2,
+      "question": "Which sales channel brought in the most revenue in Q4 2025 (October to December), and how much?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 60.4,
+      "stop_reason": "end_turn",
+      "answer": "**Q4\u202f2025 (Oct\u202f\u2013\u202fDec\u202f2025)**  \n- **Channel:** *Online*  \n- **Revenue:** **$126,116.07**\n\n*Data cleaning steps:* the `Revenue ($)` column was converted from text (removing \u201c$\u201d and commas) to numeric, and `Order Date` strings were parsed into datetime objects so the Q4 filter could be applied accurately."
+    },
+    {
+      "q": 7,
+      "run": 1,
+      "question": "What is the total revenue across all orders?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 2,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 35.0,
+      "stop_reason": "end_turn",
+      "answer": "**Total revenue across all orders:** **$856,963.11**  \n\nThe calculation involved cleaning the `Revenue ($)` column (removing `$` and commas, converting to numeric, and treating missing values as `NaN`) before summing. Six rows with null revenue were ignored in the total."
+    },
+    {
+      "q": 7,
+      "run": 2,
+      "question": "What is the total revenue across all orders?",
+      "passed": true,
+      "problems": [],
+      "tool_calls": 3,
+      "errors": 0,
+      "self_corrections": 0,
+      "seconds": 36.1,
+      "stop_reason": "end_turn",
+      "answer": "**Total revenue across all orders:** **$856,963.11**\n\n- The `Revenue ($)` column contained $ signs and commas, which were removed before conversion to float.  \n- Six rows had missing revenue values and were excluded from the sum (594 rows used out of 600)."
+    }
+  ]
+}

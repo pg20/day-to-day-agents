@@ -1,0 +1,601 @@
+Order ID,Order Date,Region,Channel,Product,Units,Revenue ($)
+ORD-10068,2025-01-02,West,Retail,Keyboard,11.0,$735.33
+ORD-10012,2025-01-04,East,Retail,Webcam,10.0,$822.49
+ORD-10526,2025-01-04,North,Retail,Webcam,3.0,$234.18
+ORD-10585,2025-01-05,West,Partner,Keyboard,11.0,$678.70
+ORD-10257,2025-01-06,West,Online,Keyboard,1.0,$66.13
+ORD-10282,2025-01-06,South,Online,Laptop,9.0,"$10,736.34"
+ORD-10435,2025-01-06,East,Partner,Webcam,1.0,$73.47
+ORD-10455,2025-01-06, west,Partner,Webcam,7.0,$522.48
+ORD-10478,2025-01-07,West,Online,Headset,10.0,$954.13
+ORD-10269,2025-01-08,East,Online,Webcam,6.0,$423.22
+ORD-10290,2025-01-08,West,Partner,Keyboard,11.0,$713.29
+ORD-10377,2025-01-08,South,Online,Webcam,11.0,$726.02
+ORD-10158,2025-01-09,West,Partner,Keyboard,1.0,$68.48
+ORD-10224,2025-01-09,NORTH ,Retail,Monitor,5.0,"$1,190.88"
+ORD-10439,2025-01-09,West,Partner,Headset,4.0,$343.28
+ORD-10593,2025-01-09,West,Online,Keyboard,8.0,$532.40
+ORD-10200,2025-01-10,East,Online,Keyboard,11.0,$777.32
+ORD-10223,2025-01-12,East,Online,Monitor,5.0,"$1,170.90"
+ORD-10360,2025-01-12,West,Partner,Webcam,8.0,$674.66
+ORD-10372,2025-01-14,West,Online,Webcam,3.0,$237.60
+ORD-10511,2025-01-15, east,Partner,Headset,3.0,$263.07
+ORD-10587,2025-01-15,East,Retail,Keyboard,,$243.48
+ORD-10072,2025-01-16,East,Online,Headset,1.0,$87.04
+ORD-10231,2025-01-16, east,Online,Headset,3.0,$251.77
+ORD-10355,2025-01-16,East,Retail,Headset,1.0,$91.14
+ORD-10548,2025-01-16,North,Retail,Webcam,9.0,$665.40
+ORD-10567,2025-01-16, south,Partner,Monitor,1.0,$208.46
+ORD-10194,2025-01-17,West,Online,Keyboard,10.0,$653.57
+ORD-10263,2025-01-17,North,Online,Keyboard,4.0,$253.53
+ORD-10512,2025-01-17,North,Online,Monitor,8.0,"$1,873.76"
+ORD-10233,2025-01-18,South,Retail,Keyboard,7.0,$459.97
+ORD-10327,2025-01-19,East,Online,Headset,1.0,$89.53
+ORD-10481,2025-01-19,North,Retail,Webcam,5.0,$366.43
+ORD-10532,2025-01-19,SOUTH ,Retail,Headset,8.0,$642.19
+ORD-10345,2025-01-20,East,Online,Laptop,10.0,"$10,514.84"
+ORD-10387,2025-01-20,South,Partner,Keyboard,2.0,$127.35
+ORD-10483,2025-01-20, south,Retail,Keyboard,9.0,$576.32
+ORD-10122,2025-01-21,West,Retail,Keyboard,3.0,$169.57
+ORD-10334,2025-01-21,North,Retail,Laptop,7.0,
+ORD-10426,2025-01-21,North,Partner,Webcam,4.0,$313.50
+ORD-10362,2025-01-23,North,Online,Keyboard,7.0,$436.07
+ORD-10370,2025-01-23,West,Partner,Webcam,10.0,$711.91
+ORD-10411,2025-01-23,South,Retail,Webcam,2.0,$153.24
+ORD-10436,2025-01-23,North,Online,Headset,10.0,$871.02
+ORD-10514,2025-01-23,West,Partner,Keyboard,11.0,$779.58
+ORD-10448,2025-01-25,NORTH ,Retail,Laptop,10.0,"$10,008.84"
+ORD-10260,2025-01-26,South,Online,Webcam,4.0,$315.14
+ORD-10309,2025-01-26,South,Retail,Keyboard,4.0,$243.13
+ORD-10504,2025-01-27,WEST ,Retail,Webcam,8.0,$639.15
+ORD-10586,2025-02-01,North,Retail,Keyboard,9.0,$571.74
+ORD-10050,2025-02-02,South,Retail,Laptop,4.0,"$4,558.91"
+ORD-10112,2025-02-02,SOUTH ,Online,Monitor,9.0,"$2,082.54"
+ORD-10005,2025-02-03,West,Partner,Keyboard,4.0,$277.45
+ORD-10321,2025-02-03,East,Retail,Webcam,4.0,$301.21
+ORD-10396,2025-02-03,East,Retail,Monitor,7.0,"$1,563.35"
+ORD-10430,2025-02-03,West,Partner,Monitor,8.0,"$2,032.71"
+ORD-10045,2025-02-04,East,Partner,Laptop,2.0,"$2,249.10"
+ORD-10084,2025-02-06,WEST ,Partner,Laptop,2.0,"$2,252.98"
+ORD-10519,2025-02-06,South,Partner,Laptop,2.0,"$2,194.86"
+ORD-10180,2025-02-07,North,Online,Keyboard,5.0,$330.48
+ORD-10337,2025-02-07,South,Online,Keyboard,8.0,$572.21
+ORD-10449,2025-02-07,North,Online,Monitor,8.0,"$1,795.67"
+ORD-10505,2025-02-07,East,Online,Webcam,9.0,$598.55
+ORD-10000,2025-02-08,NORTH ,Partner,Keyboard,9.0,$603.35
+ORD-10319,2025-02-08,South,Retail,Headset,1.0,
+ORD-10015,2025-02-09,East,Retail,Headset,9.0,$863.82
+ORD-10212,2025-02-09,West,Retail,Headset,7.0,$641.82
+ORD-10427,2025-02-09, south,Retail,Webcam,2.0,$159.76
+ORD-10052,2025-02-10,West,Partner,Monitor,4.0,$992.93
+ORD-10073,2025-02-11,East,Online,Webcam,5.0,$374.80
+ORD-10363,2025-02-12,East,Online,Laptop,6.0,"$7,299.00"
+ORD-10470,2025-02-12,East,Retail,Keyboard,3.0,$180.28
+ORD-10506,2025-02-12,North,Retail,Monitor,2.0,$485.53
+ORD-10508,2025-02-12,South,Retail,Webcam,2.0,$157.26
+ORD-10113,2025-02-13,East,Partner,Webcam,10.0,$740.60
+ORD-10114,2025-02-13,North,Online,Headset,1.0,$93.59
+ORD-10174,2025-02-13,East,Retail,Headset,10.0,$954.12
+ORD-10453,2025-02-13,South,Retail,Webcam,1.0,$78.03
+ORD-10051,2025-02-14,East,Partner,Webcam,7.0,$579.30
+ORD-10301,2025-02-14, south,Retail,Headset,4.0,$362.83
+ORD-10547,2025-02-16,West,Online,Headset,8.0,$695.36
+ORD-10415,2025-02-18,South,Retail,Webcam,8.0,$559.68
+ORD-10048,2025-02-19,West,Retail,Headset,1.0,$84.92
+ORD-10389,2025-02-19,West,Online,Headset,7.0,$623.40
+ORD-10559,2025-02-19,North,Online,Monitor,1.0,$248.68
+ORD-10138,2025-02-21,South,Retail,Laptop,11.0,"$12,451.95"
+ORD-10500,2025-02-22,North,Online,Webcam,2.0,$141.09
+ORD-10272,2025-02-23,South,Online,Headset,10.0,$914.80
+ORD-10331,2025-02-23,East,Online,Laptop,4.0,"$4,537.76"
+ORD-10471,2025-02-23,South,Online,Headset,1.0,$92.21
+ORD-10256,2025-02-24,East,Online,Headset,11.0,"$1,002.66"
+ORD-10475,2025-02-24,East,Online,Webcam,1.0,$78.01
+ORD-10075,2025-02-25,South,Retail,Keyboard,9.0,$566.57
+ORD-10181,2025-02-25,East,Retail,Webcam,9.0,$728.54
+ORD-10421,2025-02-25,South,Retail,Headset,10.0,$850.51
+ORD-10016,2025-02-26,East,Retail,Headset,2.0,$181.30
+ORD-10041,2025-02-26,North,Online,Headset,5.0,$458.87
+ORD-10467,2025-02-26,North,Online,Laptop,6.0,"$6,755.12"
+ORD-10351,2025-02-27,North,Partner,Keyboard,7.0,$476.78
+ORD-10308,2025-02-28,NORTH ,Online,Webcam,8.0,$624.13
+ORD-10091,2025-03-01, north,Online,Monitor,6.0,"$1,436.20"
+ORD-10274,2025-03-01,South,Online,Monitor,2.0,$446.76
+ORD-10216,2025-03-03,South,Online,Keyboard,11.0,$722.12
+ORD-10169,2025-03-04,East,Retail,Monitor,11.0,"$2,560.93"
+ORD-10408,2025-03-04,East,Online,Monitor,11.0,"$2,711.46"
+ORD-10451,2025-03-04,North,Retail,Keyboard,8.0,$537.07
+ORD-10079,2025-03-05,South,Online,Headset,8.0,$776.14
+ORD-10109,2025-03-05,South,Online,Keyboard,8.0,
+ORD-10374,2025-03-05,South,Online,Keyboard,8.0,$465.14
+ORD-10020,2025-03-06,South,Online,Laptop,5.0,"$6,373.57"
+ORD-10407,2025-03-06,North,Retail,Monitor,3.0,$730.77
+ORD-10460,2025-03-07,East,Online,Monitor,9.0,"$2,004.58"
+ORD-10536,2025-03-07,East,Retail,Webcam,9.0,$679.45
+ORD-10061,2025-03-08,South,Online,Keyboard,9.0,$585.92
+ORD-10560,2025-03-08,EAST ,Partner,Keyboard,7.0,$473.76
+ORD-10305,2025-03-11,South,Online,Keyboard,4.0,$267.83
+ORD-10579,2025-03-11,West,Online,Laptop,6.0,"$6,183.47"
+ORD-10010,2025-03-12,South,Partner,Monitor,9.0,"$2,147.38"
+ORD-10082,2025-03-13,West,Retail,Webcam,4.0,$305.10
+ORD-10298,2025-03-13,South,Partner,Headset,7.0,$614.37
+ORD-10255,2025-03-14,North,Partner,Headset,1.0,$96.88
+ORD-10204,2025-03-16,North,Partner,Webcam,10.0,$756.15
+ORD-10120,2025-03-17,East,Online,Keyboard,5.0,$280.38
+ORD-10341,2025-03-18,South,Online,Monitor,4.0,"$1,000.78"
+ORD-10165,2025-03-20,North,Partner,Keyboard,8.0,$537.27
+ORD-10251,2025-03-20,North,Online,Keyboard,6.0,$384.22
+ORD-10333,2025-03-20,West,Online,Monitor,3.0,$589.19
+ORD-10398,2025-03-20,West,Partner,Keyboard,8.0,$513.25
+ORD-10429,2025-03-21,North,Online,Headset,3.0,$271.45
+ORD-10092,2025-03-22,East,Online,Webcam,4.0,$338.59
+ORD-10185,2025-03-22,East,Retail,Keyboard,7.0,$440.12
+ORD-10523,2025-03-23,East,Partner,Keyboard,4.0,$280.12
+ORD-10064,2025-03-24,North,Partner,Keyboard,3.0,$208.24
+ORD-10206,2025-03-24,East,Retail,Headset,1.0,$87.41
+ORD-10036,2025-03-25,East,Partner,Webcam,1.0,$78.39
+ORD-10401,2025-03-25,South,Partner,Webcam,3.0,$239.03
+ORD-10178,2025-03-26,West,Retail,Monitor,4.0,$926.26
+ORD-10239,2025-03-26,North,Online,Laptop,8.0,"$10,165.31"
+ORD-10423,2025-03-26,West,Retail,Headset,4.0,$342.93
+ORD-10057,2025-03-27,South,Online,Webcam,10.0,$744.63
+ORD-10367,2025-03-27,North,Online,Monitor,8.0,"$1,970.48"
+ORD-10001,2025-03-28,West,Online,Headset,1.0,$73.51
+ORD-10078,2025-03-28,South,Online,Headset,6.0,$604.00
+ORD-10117,2025-03-29,West,Retail,Laptop,4.0,"$4,534.93"
+ORD-10380,2025-03-29,East,Partner,Webcam,1.0,$79.88
+ORD-10008,2025-03-30,East,Retail,Headset,10.0,$908.50
+ORD-10060,2025-03-30,West,Retail,Keyboard,6.0,$404.50
+ORD-10164,2025-03-31,West,Retail,Headset,11.0,$890.08
+ORD-10189,2025-03-31, east,Retail,Monitor,10.0,"$2,378.13"
+ORD-10556,2025-03-31,North,Online,Keyboard,9.0,$619.79
+ORD-10034,2025-04-01,East,Online,Webcam,7.0,$517.77
+ORD-10021,2025-04-02, east,Retail,Headset,10.0,$937.19
+ORD-10148,2025-04-04,South,Retail,Monitor,10.0,"$2,649.24"
+ORD-10491,2025-04-04,South,Partner,Monitor,10.0,"$2,521.02"
+ORD-10071,2025-04-06,North,Online,Monitor,6.0,"$1,345.23"
+ORD-10095,2025-04-06,East,Retail,Webcam,10.0,$816.86
+ORD-10533,2025-04-06,South,Partner,Headset,8.0,$674.22
+ORD-10365,2025-04-07,North,Retail,Monitor,4.0,$831.79
+ORD-10480,2025-04-07,North,Partner,Laptop,10.0,"$11,333.36"
+ORD-10202,2025-04-08,East,Retail,Headset,3.0,$253.05
+ORD-10399,2025-04-08, south,Online,Laptop,10.0,"$11,199.30"
+ORD-10595,2025-04-09, west,Online,Headset,6.0,$473.35
+ORD-10028,2025-04-11,WEST ,Retail,Webcam,3.0,$248.28
+ORD-10317,2025-04-11,South,Retail,Laptop,6.0,"$6,599.81"
+ORD-10022,2025-04-13,East,Partner,Webcam,8.0,$614.27
+ORD-10098,2025-04-13,NORTH ,Partner,Webcam,2.0,$154.47
+ORD-10152,2025-04-13,North,Online,Laptop,3.0,"$3,546.26"
+ORD-10284,2025-04-13,West,Partner,Headset,9.0,$950.65
+ORD-10324,2025-04-14,East,Retail,Monitor,9.0,"$2,376.84"
+ORD-10472,2025-04-14,East,Online,Monitor,6.0,"$1,339.71"
+ORD-10502,2025-04-14,West,Partner,Headset,10.0,$891.45
+ORD-10134,2025-04-16,North,Online,Keyboard,4.0,$268.99
+ORD-10275,2025-04-17,North,Online,Headset,11.0,"$1,052.37"
+ORD-10067,2025-04-18,West,Retail,Keyboard,7.0,$471.06
+ORD-10159,2025-04-18,North,Partner,Laptop,5.0,"$6,015.45"
+ORD-10089,2025-04-19,East,Retail,Headset,5.0,$489.48
+ORD-10046,2025-04-20,East,Online,Keyboard,6.0,$409.15
+ORD-10433,2025-04-20,East,Partner,Monitor,5.0,"$1,015.42"
+ORD-10443,2025-04-20,North,Online,Keyboard,,$312.31
+ORD-10535,2025-04-20,North,Online,Webcam,10.0,$743.44
+ORD-10348,2025-04-21,North,Online,Headset,6.0,$524.81
+ORD-10336,2025-04-22,NORTH ,Online,Headset,8.0,$708.46
+ORD-10369,2025-04-22,South,Online,Keyboard,8.0,$477.15
+ORD-10394,2025-04-23,North,Retail,Keyboard,2.0,$126.83
+ORD-10410,2025-04-23,North,Retail,Keyboard,6.0,$419.52
+ORD-10273,2025-04-24, west,Retail,Laptop,3.0,"$3,609.29"
+ORD-10126,2025-04-25,SOUTH ,Retail,Webcam,11.0,$769.95
+ORD-10406,2025-04-25,EAST ,Retail,Webcam,3.0,$220.48
+ORD-10549,2025-04-25,East,Online,Laptop,7.0,"$8,486.87"
+ORD-10059,2025-04-27,East,Retail,Webcam,4.0,$308.84
+ORD-10210,2025-04-28,SOUTH ,Online,Headset,3.0,$282.28
+ORD-10013,2025-04-30,South,Online,Keyboard,11.0,$740.79
+ORD-10069,2025-04-30,East,Retail,Monitor,6.0,"$1,476.90"
+ORD-10199,2025-04-30,West,Online,Keyboard,10.0,$672.17
+ORD-10135,2025-05-01,South,Online,Headset,6.0,$555.41
+ORD-10213,2025-05-01,South,Online,Keyboard,6.0,$373.55
+ORD-10123,2025-05-02,East,Retail,Monitor,5.0,"$1,244.93"
+ORD-10458,2025-05-03,North,Online,Keyboard,4.0,$273.21
+ORD-10225,2025-05-04,West,Retail,Webcam,4.0,$310.64
+ORD-10184,2025-05-06,West,Retail,Keyboard,4.0,$264.99
+ORD-10375,2025-05-06,South,Online,Monitor,3.0,$699.04
+ORD-10498,2025-05-08,West,Retail,Monitor,2.0,$443.98
+ORD-10528,2025-05-08,North,Online,Headset,9.0,$818.75
+ORD-10531,2025-05-09,East,Online,Headset,7.0,$642.54
+ORD-10247,2025-05-10,East,Partner,Keyboard,9.0,$591.95
+ORD-10292,2025-05-10,North,Online,Headset,5.0,$445.91
+ORD-10554,2025-05-10,South,Partner,Webcam,4.0,$300.20
+ORD-10226,2025-05-12,South,Retail,Webcam,7.0,$507.63
+ORD-10537,2025-05-12,South,Online,Webcam,9.0,$686.36
+ORD-10393,2025-05-13,East,Retail,Monitor,6.0,"$1,295.23"
+ORD-10139,2025-05-14,North,Partner,Keyboard,6.0,$407.31
+ORD-10249,2025-05-14,South,Retail,Webcam,6.0,$453.06
+ORD-10570,2025-05-16,South,Partner,Monitor,11.0,"$2,476.37"
+ORD-10163,2025-05-17,South,Retail,Headset,11.0,$824.45
+ORD-10227,2025-05-17,East,Online,Keyboard,5.0,$345.03
+ORD-10234,2025-05-18,South,Retail,Headset,9.0,$742.86
+ORD-10246,2025-05-18,West,Retail,Headset,4.0,$326.30
+ORD-10409,2025-05-18,North,Partner,Headset,3.0,$260.45
+ORD-10156,2025-05-19,West,Retail,Keyboard,4.0,$261.77
+ORD-10167,2025-05-19,North,Partner,Keyboard,3.0,$183.75
+ORD-10243,2025-05-19,South,Online,Headset,7.0,$632.98
+ORD-10419,2025-05-19,West,Online,Keyboard,5.0,$346.65
+ORD-10295,2025-05-21,North,Online,Monitor,11.0,"$2,617.43"
+ORD-10388,2025-05-21,East,Retail,Headset,5.0,$441.17
+ORD-10432,2025-05-21,East,Retail,Monitor,11.0,"$2,835.12"
+ORD-10151,2025-05-22,West,Online,Webcam,2.0,$143.03
+ORD-10179,2025-05-22,North,Partner,Keyboard,7.0,$448.27
+ORD-10027,2025-05-23,West,Online,Headset,8.0,$637.36
+ORD-10063,2025-05-23, east,Online,Webcam,2.0,$133.17
+ORD-10103,2025-05-23,West,Partner,Monitor,5.0,"$1,046.86"
+ORD-10520,2025-05-23,West,Online,Headset,8.0,$694.84
+ORD-10150,2025-05-24,South,Retail,Webcam,4.0,$302.25
+ORD-10004,2025-05-26,West,Online,Headset,5.0,$494.06
+ORD-10017,2025-05-26,West,Retail,Headset,11.0,"$1,006.78"
+ORD-10054,2025-05-26,East,Retail,Webcam,1.0,$73.41
+ORD-10195,2025-05-26,South,Partner,Monitor,8.0,"$1,762.75"
+ORD-10588,2025-05-26,NORTH ,Online,Webcam,3.0,$237.55
+ORD-10356,2025-05-27,South,Online,Keyboard,6.0,$389.11
+ORD-10445,2025-05-28,East,Online,Headset,2.0,$181.09
+ORD-10245,2025-05-29, west,Online,Monitor,6.0,"$1,367.88"
+ORD-10147,2025-05-30, west,Retail,Laptop,5.0,"$5,389.36"
+ORD-10441,2025-05-30, north,Online,Keyboard,10.0,$645.18
+ORD-10094,2025-05-31,North,Online,Headset,8.0,$700.57
+ORD-10218,2025-05-31,North,Online,Keyboard,5.0,$316.67
+ORD-10105,2025-06-01, north,Online,Keyboard,7.0,$466.16
+ORD-10464,2025-06-02,South,Online,Keyboard,7.0,$457.93
+ORD-10402,2025-06-03,North,Retail,Headset,4.0,$354.97
+ORD-10183,2025-06-04,South,Partner,Webcam,7.0,$517.79
+ORD-10191,2025-06-04,North,Partner,Headset,5.0,$466.46
+ORD-10265,2025-06-04,North,Retail,Webcam,5.0,$330.46
+ORD-10584,2025-06-04,East,Online,Headset,9.0,
+ORD-10030,2025-06-05,South,Retail,Laptop,5.0,"$6,244.96"
+ORD-10418,2025-06-05,West,Retail,Laptop,,"$12,910.02"
+ORD-10003,2025-06-06,West,Retail,Webcam,3.0,$215.19
+ORD-10474,2025-06-06,North,Online,Keyboard,8.0,$553.43
+ORD-10118,2025-06-07,North,Retail,Webcam,11.0,$833.85
+ORD-10049,2025-06-08, east,Retail,Monitor,10.0,"$2,415.30"
+ORD-10058,2025-06-08,North,Online,Headset,8.0,$749.02
+ORD-10111,2025-06-08,East,Online,Webcam,4.0,$326.85
+ORD-10307,2025-06-08,West,Retail,Monitor,1.0,$277.26
+ORD-10510,2025-06-08,East,Partner,Headset,9.0,$856.11
+ORD-10564,2025-06-08,South,Online,Headset,2.0,$179.59
+ORD-10143,2025-06-09,East,Retail,Monitor,4.0,$977.74
+ORD-10325,2025-06-09,West,Retail,Monitor,8.0,"$1,702.79"
+ORD-10371,2025-06-10, south,Partner,Keyboard,11.0,$702.75
+ORD-10107,2025-06-11,North,Retail,Keyboard,2.0,$131.54
+ORD-10296,2025-06-11,South,Online,Webcam,3.0,$248.89
+ORD-10546,2025-06-11,EAST ,Online,Keyboard,2.0,$132.11
+ORD-10578,2025-06-12,East,Online,Keyboard,8.0,$567.81
+ORD-10477,2025-06-13,South,Retail,Keyboard,3.0,$189.12
+ORD-10285,2025-06-15,West,Online,Headset,3.0,$228.42
+ORD-10382,2025-06-15,East,Partner,Headset,2.0,$166.61
+ORD-10119,2025-06-16, north,Online,Laptop,4.0,"$4,252.89"
+ORD-10131,2025-06-16,North,Online,Monitor,1.0,$262.61
+ORD-10583,2025-06-16,South,Partner,Keyboard,6.0,$416.00
+ORD-10133,2025-06-17, east,Online,Keyboard,9.0,$593.60
+ORD-10232,2025-06-17,South,Online,Headset,4.0,$312.06
+ORD-10420,2025-06-18,WEST ,Online,Monitor,5.0,"$1,159.34"
+ORD-10154,2025-06-19,WEST ,Retail,Laptop,5.0,"$5,425.10"
+ORD-10168,2025-06-20,NORTH ,Online,Keyboard,1.0,$63.81
+ORD-10352,2025-06-20,North,Retail,Monitor,1.0,$247.64
+ORD-10144,2025-06-21,East,Retail,Webcam,7.0,$512.13
+ORD-10222,2025-06-22,North,Retail,Keyboard,2.0,$127.36
+ORD-10220,2025-06-23,South,Online,Keyboard,7.0,$475.14
+ORD-10404,2025-06-23,North,Partner,Webcam,2.0,$160.49
+ORD-10029,2025-06-24,West,Partner,Webcam,7.0,$536.59
+ORD-10065,2025-06-24,South,Retail,Monitor,4.0,$912.91
+ORD-10106,2025-06-26,East,Online,Headset,7.0,$598.50
+ORD-10250,2025-06-26,East,Partner,Monitor,2.0,$487.38
+ORD-10422,2025-06-26,North,Online,Webcam,11.0,$851.42
+ORD-10574,2025-06-26,WEST ,Online,Keyboard,4.0,$243.26
+ORD-10244,2025-06-27,East,Online,Keyboard,,$628.70
+ORD-10252,2025-06-27,EAST ,Online,Keyboard,3.0,$171.52
+ORD-10590,2025-06-27,North,Online,Laptop,1.0,"$1,202.85"
+ORD-10235,2025-06-28,East,Online,Keyboard,1.0,$64.22
+ORD-10501,2025-06-28,South,Partner,Laptop,8.0,"$9,164.06"
+ORD-10599,2025-06-28,North,Retail,Monitor,7.0,
+ORD-10230,2025-06-29,North,Online,Keyboard,9.0,$544.81
+ORD-10544,2025-06-29,North,Partner,Webcam,6.0,$410.66
+ORD-10486,2025-06-30,East,Retail,Headset,7.0,$689.72
+ORD-10339,2025-07-01,North,Partner,Laptop,2.0,"$2,243.44"
+ORD-10454,2025-07-01,South,Online,Monitor,9.0,"$2,238.66"
+ORD-10116,2025-07-02,West,Online,Keyboard,3.0,$210.89
+ORD-10405,2025-07-03,East,Partner,Monitor,4.0,"$1,006.44"
+ORD-10581,2025-07-03, north,Online,Headset,9.0,$767.47
+ORD-10037,2025-07-05,West,Online,Monitor,1.0,$208.55
+ORD-10366,2025-07-05,East,Online,Monitor,8.0,"$1,918.67"
+ORD-10469,2025-07-05, north,Online,Monitor,1.0,$225.65
+ORD-10074,2025-07-06,West,Retail,Webcam,9.0,$691.67
+ORD-10329,2025-07-06, north,Online,Keyboard,7.0,$462.19
+ORD-10186,2025-07-08,North,Retail,Headset,8.0,$727.12
+ORD-10228,2025-07-08,West,Retail,Laptop,2.0,"$2,326.63"
+ORD-10187,2025-07-09,North,Online,Laptop,8.0,"$9,166.44"
+ORD-10146,2025-07-10,East,Partner,Keyboard,5.0,$331.81
+ORD-10457,2025-07-10,West,Online,Webcam,4.0,$314.02
+ORD-10476,2025-07-10,NORTH ,Online,Monitor,4.0,$880.17
+ORD-10543,2025-07-10,East,Partner,Headset,5.0,$450.12
+ORD-10173,2025-07-11,North,Retail,Laptop,7.0,"$8,357.82"
+ORD-10485,2025-07-11,North,Online,Webcam,6.0,$430.56
+ORD-10304,2025-07-12,South,Online,Keyboard,10.0,$626.89
+ORD-10353,2025-07-12,West,Online,Webcam,7.0,$471.22
+ORD-10373,2025-07-13,South,Retail,Headset,2.0,$168.54
+ORD-10182,2025-07-14,SOUTH ,Online,Keyboard,4.0,$283.85
+ORD-10359,2025-07-14,North,Online,Monitor,10.0,"$2,153.39"
+ORD-10130,2025-07-15,West,Retail,Keyboard,10.0,$693.23
+ORD-10044,2025-07-16,West,Partner,Monitor,2.0,$484.62
+ORD-10561,2025-07-16,North,Retail,Keyboard,1.0,$70.54
+ORD-10482,2025-07-18,North,Retail,Webcam,2.0,$145.21
+ORD-10343,2025-07-19, south,Online,Keyboard,3.0,$185.00
+ORD-10509,2025-07-19,East,Online,Keyboard,3.0,$204.83
+ORD-10124,2025-07-20,North,Online,Keyboard,11.0,$752.47
+ORD-10242,2025-07-20,East,Partner,Keyboard,11.0,$750.56
+ORD-10042,2025-07-21,EAST ,Retail,Keyboard,11.0,$723.76
+ORD-10108,2025-07-21,North,Retail,Headset,10.0,$892.70
+ORD-10177,2025-07-22,South,Retail,Keyboard,9.0,$596.80
+ORD-10214,2025-07-22,East,Partner,Monitor,3.0,$736.97
+ORD-10121,2025-07-23,North,Retail,Keyboard,8.0,$514.88
+ORD-10589,2025-07-23,West,Partner,Keyboard,1.0,$68.93
+ORD-10271,2025-07-24,West,Partner,Headset,7.0,$626.19
+ORD-10424,2025-07-24,North,Retail,Keyboard,8.0,$560.06
+ORD-10497,2025-07-24, north,Retail,Monitor,7.0,"$1,697.66"
+ORD-10541,2025-07-24,West,Online,Webcam,10.0,$843.86
+ORD-10293,2025-07-26,East,Partner,Monitor,1.0,$241.08
+ORD-10137,2025-07-27,West,Online,Laptop,1.0,"$1,029.74"
+ORD-10545,2025-07-27,East,Online,Headset,10.0,$913.53
+ORD-10591,2025-07-27,North,Online,Headset,10.0,$926.33
+ORD-10171,2025-07-30,South,Online,Laptop,3.0,"$3,593.73"
+ORD-10566,2025-07-30,East,Online,Monitor,6.0,"$1,472.12"
+ORD-10386,2025-07-31,North,Online,Keyboard,2.0,$127.61
+ORD-10463,2025-07-31,North,Online,Keyboard,10.0,$624.89
+ORD-10153,2025-08-01,North,Online,Webcam,3.0,$222.88
+ORD-10128,2025-08-02,South,Online,Webcam,9.0,$680.66
+ORD-10280,2025-08-02,SOUTH ,Online,Monitor,9.0,"$2,362.22"
+ORD-10299,2025-08-02,South,Retail,Keyboard,8.0,$523.22
+ORD-10303,2025-08-02,South,Online,Keyboard,3.0,$190.16
+ORD-10521,2025-08-02,East,Online,Webcam,8.0,$630.90
+ORD-10142,2025-08-03,South,Partner,Headset,,$710.09
+ORD-10019,2025-08-04,East,Online,Webcam,4.0,$300.43
+ORD-10007,2025-08-05, south,Retail,Laptop,1.0,"$1,106.92"
+ORD-10557,2025-08-05,South,Online,Laptop,4.0,"$4,608.99"
+ORD-10043,2025-08-07,South,Online,Webcam,1.0,$73.77
+ORD-10100,2025-08-07,East,Online,Keyboard,2.0,$139.41
+ORD-10209,2025-08-07,South,Retail,Keyboard,10.0,$663.53
+ORD-10378,2025-08-07,SOUTH ,Retail,Headset,5.0,$476.91
+ORD-10110,2025-08-08,South,Retail,Monitor,8.0,"$1,930.38"
+ORD-10219,2025-08-09,East,Retail,Headset,8.0,$747.17
+ORD-10444,2025-08-10,East,Online,Headset,6.0,$534.37
+ORD-10033,2025-08-12,South,Retail,Laptop,8.0,"$8,573.64"
+ORD-10040,2025-08-12,North,Online,Monitor,7.0,"$1,544.40"
+ORD-10162,2025-08-12,West,Online,Laptop,9.0,
+ORD-10484,2025-08-12,North,Online,Laptop,7.0,"$8,889.70"
+ORD-10297,2025-08-13,East,Retail,Monitor,11.0,"$2,742.11"
+ORD-10277,2025-08-14,West,Online,Keyboard,1.0,$65.56
+ORD-10552,2025-08-15,West,Retail,Headset,2.0,$198.87
+ORD-10438,2025-08-16,North,Partner,Laptop,2.0,"$2,174.94"
+ORD-10254,2025-08-17,West,Online,Keyboard,3.0,$188.35
+ORD-10527,2025-08-17,East,Online,Laptop,3.0,"$3,486.19"
+ORD-10026,2025-08-18,West,Retail,Headset,6.0,$521.67
+ORD-10160,2025-08-18,North,Retail,Headset,11.0,"$1,036.70"
+ORD-10056,2025-08-19,WEST ,Retail,Monitor,8.0,"$1,985.93"
+ORD-10085,2025-08-19,South,Retail,Webcam,1.0,$78.72
+ORD-10141,2025-08-20,South,Online,Monitor,10.0,"$2,480.38"
+ORD-10211,2025-08-20,South,Online,Laptop,8.0,"$9,196.52"
+ORD-10270,2025-08-21,North,Online,Keyboard,2.0,$121.80
+ORD-10338,2025-08-21,West,Retail,Laptop,9.0,"$9,904.68"
+ORD-10376,2025-08-21,West,Online,Keyboard,11.0,$777.65
+ORD-10417,2025-08-21,North,Retail,Monitor,11.0,"$2,745.69"
+ORD-10006,2025-08-22,West,Online,Laptop,2.0,"$2,389.49"
+ORD-10115,2025-08-22,East,Retail,Keyboard,7.0,$386.88
+ORD-10188,2025-08-23,North,Online,Keyboard,3.0,$197.15
+ORD-10383,2025-08-23,East,Retail,Webcam,2.0,$155.96
+ORD-10397,2025-08-23,East,Retail,Headset,1.0,$82.44
+ORD-10594,2025-08-23,North,Retail,Headset,1.0,$97.58
+ORD-10023,2025-08-24,East,Online,Webcam,3.0,$247.98
+ORD-10161,2025-08-24, east,Online,Webcam,3.0,$232.93
+ORD-10288,2025-08-24,West,Online,Headset,1.0,$79.16
+ORD-10575,2025-08-24,West,Retail,Keyboard,9.0,$532.59
+ORD-10267,2025-08-26,East,Retail,Webcam,10.0,$675.26
+ORD-10381,2025-08-26,South,Retail,Monitor,11.0,"$2,641.76"
+ORD-10577,2025-08-27,West,Online,Keyboard,6.0,$391.80
+ORD-10136,2025-08-28,North,Online,Keyboard,9.0,$627.22
+ORD-10240,2025-08-28,South,Retail,Keyboard,2.0,$122.09
+ORD-10573,2025-08-28,East,Online,Keyboard,5.0,$319.97
+ORD-10104,2025-08-29,East,Retail,Webcam,3.0,$205.09
+ORD-10262,2025-08-29,East,Online,Webcam,4.0,$308.85
+ORD-10070,2025-08-30,SOUTH ,Online,Webcam,4.0,$300.44
+ORD-10155,2025-08-30,South,Online,Monitor,5.0,"$1,150.35"
+ORD-10215,2025-08-30,North,Online,Monitor,5.0,"$1,299.30"
+ORD-10517,2025-08-30,East,Partner,Headset,5.0,$400.52
+ORD-10132,2025-09-01,South,Online,Monitor,5.0,"$1,055.22"
+ORD-10332,2025-09-02,North,Partner,Headset,,$276.22
+ORD-10335,2025-09-02,South,Online,Keyboard,8.0,$549.29
+ORD-10361,2025-09-02,West,Retail,Keyboard,5.0,$338.60
+ORD-10542,2025-09-02,East,Online,Webcam,11.0,$834.44
+ORD-10172,2025-09-03,North,Online,Laptop,10.0,"$11,849.99"
+ORD-10087,2025-09-04,South,Online,Webcam,8.0,$584.69
+ORD-10088,2025-09-06,East,Online,Laptop,10.0,"$12,126.18"
+ORD-10592,2025-09-06,West,Retail,Headset,8.0,$707.13
+ORD-10066,2025-09-07,East,Online,Headset,6.0,$568.90
+ORD-10459,2025-09-08,North,Retail,Keyboard,6.0,$403.55
+ORD-10192,2025-09-09,East,Retail,Headset,,$185.46
+ORD-10412,2025-09-09,South,Partner,Webcam,6.0,$431.08
+ORD-10503,2025-09-09,North,Online,Keyboard,4.0,$233.61
+ORD-10524,2025-09-10,North,Online,Webcam,1.0,$73.16
+ORD-10326,2025-09-11,South,Retail,Keyboard,1.0,$69.16
+ORD-10400,2025-09-11,North,Partner,Monitor,4.0,"$1,018.38"
+ORD-10534,2025-09-11,West,Partner,Webcam,11.0,$806.32
+ORD-10580,2025-09-13,West,Partner,Laptop,6.0,"$7,017.49"
+ORD-10236,2025-09-16,East,Retail,Laptop,11.0,"$11,742.60"
+ORD-10442,2025-09-16,North,Retail,Webcam,7.0,$543.04
+ORD-10018,2025-09-17,South,Online,Headset,1.0,$87.74
+ORD-10431,2025-09-17,East,Partner,Headset,7.0,$697.52
+ORD-10571,2025-09-17,East,Partner,Monitor,6.0,"$1,424.57"
+ORD-10572,2025-09-17,South,Partner,Monitor,8.0,"$1,844.71"
+ORD-10447,2025-09-18,West,Retail,Laptop,2.0,"$2,397.10"
+ORD-10465,2025-09-18,South,Online,Headset,11.0,$984.51
+ORD-10062,2025-09-19,East,Retail,Webcam,2.0,$149.87
+ORD-10440,2025-09-19,North,Online,Webcam,11.0,$853.74
+ORD-10466,2025-09-21,West,Online,Headset,9.0,$797.85
+ORD-10208,2025-09-22,West,Online,Keyboard,4.0,$275.65
+ORD-10032,2025-09-23,South,Partner,Laptop,10.0,"$11,415.96"
+ORD-10456,2025-09-23,East,Retail,Webcam,2.0,$144.73
+ORD-10166,2025-09-24,East,Online,Monitor,9.0,"$1,943.16"
+ORD-10522,2025-09-24,West,Online,Monitor,8.0,"$1,932.52"
+ORD-10248,2025-09-25,East,Online,Headset,7.0,$624.08
+ORD-10515,2025-09-25,West,Online,Webcam,4.0,$283.32
+ORD-10598,2025-09-25,West,Retail,Webcam,11.0,$834.69
+ORD-10384,2025-09-26,East,Online,Keyboard,4.0,$269.98
+ORD-10024,2025-09-27,South,Retail,Headset,8.0,$750.47
+ORD-10428,2025-09-27,West,Online,Laptop,2.0,"$2,474.51"
+ORD-10569,2025-09-28,West,Retail,Keyboard,5.0,$337.04
+ORD-10035,2025-09-29, west,Online,Keyboard,6.0,$352.14
+ORD-10346,2025-09-29,East,Partner,Laptop,11.0,"$12,530.19"
+ORD-10403,2025-09-30,West,Retail,Headset,9.0,$841.26
+ORD-10038,2025-10-01,North,Partner,Monitor,1.0,$319.12
+ORD-10258,2025-10-01,West,Online,Headset,2.0,$236.89
+ORD-10312,2025-10-01,North,Retail,Monitor,9.0,"$2,646.70"
+ORD-10425,2025-10-02,West,Retail,Monitor,11.0,"$3,818.35"
+ORD-10002,2025-10-03,North,Retail,Keyboard,11.0,$903.55
+ORD-10176,2025-10-06,West,Online,Laptop,10.0,"$13,483.87"
+ORD-10446,2025-10-06,South,Online,Headset,7.0,$881.43
+ORD-10031,2025-10-08,West,Online,Laptop,2.0,"$3,313.91"
+ORD-10313,2025-10-08,North,Online,Headset,6.0,$746.25
+ORD-10354,2025-10-08,South,Partner,Monitor,8.0,"$2,475.46"
+ORD-10488,2025-10-08,South,Online,Laptop,9.0,"$13,932.22"
+ORD-10513,2025-10-09,West,Online,Headset,10.0,"$1,129.74"
+ORD-10358,2025-10-10,West,Online,Headset,2.0,$225.29
+ORD-10493,2025-10-10,West,Retail,Laptop,11.0,"$18,289.95"
+ORD-10014,2025-10-11,SOUTH ,Online,Laptop,2.0,"$2,822.23"
+ORD-10323,2025-10-11,North,Online,Keyboard,1.0,$78.92
+ORD-10009,2025-10-13,South,Online,Monitor,1.0,$292.49
+ORD-10205,2025-10-13,West,Online,Webcam,2.0,$195.38
+ORD-10311,2025-10-15,South,Retail,Headset,5.0,$598.57
+ORD-10390,2025-10-16,West,Retail,Headset,1.0,$126.81
+ORD-10125,2025-10-17,South,Retail,Webcam,8.0,$767.88
+ORD-10507,2025-10-17,North,Retail,Keyboard,2.0,$160.28
+ORD-10099,2025-10-19,East,Retail,Monitor,3.0,"$1,041.78"
+ORD-10392,2025-10-19,SOUTH ,Retail,Laptop,3.0,"$4,531.78"
+ORD-10437,2025-10-19,North,Online,Webcam,2.0,$198.94
+ORD-10479,2025-10-20,South,Online,Webcam,9.0,$955.95
+ORD-10539,2025-10-20, west,Online,Headset,6.0,$736.07
+ORD-10525,2025-10-21, north,Retail,Laptop,7.0,"$11,356.10"
+ORD-10238,2025-10-22,SOUTH ,Online,Monitor,10.0,"$2,979.85"
+ORD-10395,2025-10-24,North,Online,Monitor,4.0,"$1,327.78"
+ORD-10081,2025-10-29,East,Retail,Keyboard,9.0,$855.63
+ORD-10201,2025-10-29,North,Partner,Keyboard,11.0,$928.04
+ORD-10318,2025-10-29,South,Retail,Keyboard,8.0,$612.09
+ORD-10538,2025-10-29,West,Retail,Headset,8.0,"$1,083.49"
+ORD-10310,2025-10-31,West,Online,Monitor,10.0,"$3,191.27"
+ORD-10203,2025-11-01, west,Online,Keyboard,8.0,$721.30
+ORD-10568,2025-11-01,South,Online,Keyboard,3.0,$262.12
+ORD-10175,2025-11-02, east,Partner,Headset,11.0,"$1,332.51"
+ORD-10086,2025-11-04,North,Online,Laptop,10.0,"$16,006.30"
+ORD-10294,2025-11-05,EAST ,Retail,Keyboard,3.0,$248.93
+ORD-10268,2025-11-07,North,Online,Webcam,6.0,$612.34
+ORD-10540,2025-11-07,West,Online,Keyboard,11.0,$943.49
+ORD-10283,2025-11-08,West,Partner,Headset,6.0,$713.00
+ORD-10490,2025-11-08,EAST ,Partner,Monitor,2.0,$654.90
+ORD-10266,2025-11-09,EAST ,Retail,Headset,2.0,$239.40
+ORD-10090,2025-11-10,South,Retail,Webcam,6.0,$681.05
+ORD-10518,2025-11-10,WEST ,Online,Headset,11.0,"$1,243.52"
+ORD-10416,2025-11-11,North,Online,Laptop,6.0,"$9,228.46"
+ORD-10149,2025-11-12,South,Partner,Keyboard,5.0,$408.00
+ORD-10011,2025-11-13,West,Online,Monitor,6.0,"$1,937.58"
+ORD-10302,2025-11-13,West,Online,Headset,6.0,$761.35
+ORD-10276,2025-11-14,East,Online,Webcam,1.0,$98.26
+ORD-10349,2025-11-14,North,Retail,Headset,11.0,"$1,406.45"
+ORD-10342,2025-11-16,North,Online,Keyboard,5.0,$400.76
+ORD-10452,2025-11-16,West,Retail,Headset,8.0,$963.98
+ORD-10499,2025-11-16,West,Retail,Monitor,11.0,"$3,240.09"
+ORD-10558,2025-11-16,North,Partner,Keyboard,2.0,$179.26
+ORD-10473,2025-11-17,South,Online,Laptop,2.0,"$3,011.33"
+ORD-10314,2025-11-18,East,Retail,Monitor,10.0,"$3,170.52"
+ORD-10315,2025-11-18, east,Retail,Webcam,8.0,$855.36
+ORD-10414,2025-11-18,South,Online,Webcam,3.0,$315.52
+ORD-10516,2025-11-18,South,Online,Headset,4.0,$489.53
+ORD-10039,2025-11-19,East,Online,Monitor,6.0,"$1,667.78"
+ORD-10096,2025-11-19,North,Online,Webcam,1.0,$110.00
+ORD-10207,2025-11-19,North,Online,Headset,10.0,"$1,273.81"
+ORD-10565,2025-11-19,North,Online,Headset,2.0,$235.59
+ORD-10170,2025-11-20,West,Retail,Webcam,10.0,"$1,009.55"
+ORD-10237,2025-11-20,West,Partner,Keyboard,8.0,$791.41
+ORD-10364,2025-11-20,NORTH ,Retail,Monitor,4.0,"$1,332.13"
+ORD-10330,2025-11-22,East,Retail,Webcam,11.0,"$1,091.57"
+ORD-10347,2025-11-22,North,Retail,Keyboard,1.0,$92.26
+ORD-10450,2025-11-22,West,Retail,Keyboard,10.0,$951.39
+ORD-10492,2025-11-22,East,Partner,Keyboard,4.0,$370.75
+ORD-10101,2025-11-24,West,Partner,Webcam,4.0,$400.92
+ORD-10487,2025-11-24,West,Retail,Webcam,1.0,$88.41
+ORD-10025,2025-11-26,South,Online,Keyboard,9.0,$739.67
+ORD-10053,2025-11-26,West,Partner,Headset,6.0,$767.60
+ORD-10083,2025-11-26,North,Online,Headset,1.0,$121.00
+ORD-10229,2025-11-26,South,Partner,Headset,8.0,$931.47
+ORD-10261,2025-11-26,East,Retail,Webcam,1.0,$104.94
+ORD-10281,2025-11-26,South,Online,Webcam,3.0,$309.57
+ORD-10193,2025-11-27,East,Online,Webcam,8.0,$810.21
+ORD-10350,2025-11-27,WEST ,Online,Monitor,,$329.17
+ORD-10259,2025-11-28, west,Online,Keyboard,1.0,$95.14
+ORD-10316,2025-11-29,West,Partner,Keyboard,4.0,$322.69
+ORD-10379,2025-11-29,North,Online,Headset,5.0,$619.97
+ORD-10328,2025-11-30,West,Online,Keyboard,8.0,$771.84
+ORD-10102,2025-12-01,West,Partner,Keyboard,5.0,$422.94
+ORD-10279,2025-12-01,North,Partner,Keyboard,9.0,$864.78
+ORD-10300,2025-12-01,West,Retail,Headset,5.0,$627.92
+ORD-10496,2025-12-03,East,Partner,Keyboard,9.0,$822.98
+ORD-10221,2025-12-04,South,Online,Webcam,7.0,$720.02
+ORD-10555,2025-12-04,West,Partner,Webcam,2.0,$195.59
+ORD-10553,2025-12-05, west,Partner,Keyboard,8.0,$731.48
+ORD-10055,2025-12-06,North,Retail,Monitor,4.0,"$1,353.27"
+ORD-10286,2025-12-06,East,Partner,Webcam,1.0,$104.95
+ORD-10241,2025-12-07,South,Retail,Headset,5.0,$521.84
+ORD-10320,2025-12-07,East,Online,Keyboard,9.0,$777.01
+ORD-10529,2025-12-08,East,Retail,Keyboard,6.0,$501.15
+ORD-10344,2025-12-09,West,Online,Monitor,8.0,"$2,725.14"
+ORD-10097,2025-12-10,North,Retail,Headset,6.0,$759.15
+ORD-10140,2025-12-10,NORTH ,Retail,Webcam,3.0,$323.57
+ORD-10340,2025-12-10,North,Partner,Monitor,4.0,"$1,324.51"
+ORD-10489,2025-12-10,East,Partner,Keyboard,4.0,$375.95
+ORD-10550,2025-12-10,South,Partner,Webcam,11.0,"$1,038.98"
+ORD-10576,2025-12-10,East,Online,Webcam,3.0,$313.37
+ORD-10145,2025-12-11,South,Online,Monitor,10.0,"$3,110.13"
+ORD-10287,2025-12-11, north,Partner,Headset,4.0,$464.67
+ORD-10198,2025-12-12,West,Retail,Laptop,2.0,"$3,142.01"
+ORD-10368,2025-12-12,South,Partner,Monitor,8.0,"$2,756.69"
+ORD-10530,2025-12-12,South,Online,Webcam,6.0,$568.76
+ORD-10080,2025-12-13,West,Retail,Monitor,7.0,"$2,349.91"
+ORD-10197,2025-12-14,West,Partner,Webcam,11.0,"$1,063.72"
+ORD-10264,2025-12-14,East,Partner,Laptop,9.0,"$12,055.72"
+ORD-10563,2025-12-14,North,Retail,Monitor,7.0,"$2,350.07"
+ORD-10093,2025-12-15,North,Online,Webcam,11.0,"$1,111.22"
+ORD-10196,2025-12-16,EAST ,Partner,Keyboard,7.0,$603.19
+ORD-10253,2025-12-16,South,Online,Webcam,9.0,$920.98
+ORD-10289,2025-12-16,East,Partner,Webcam,9.0,$964.21
+ORD-10129,2025-12-17,East,Retail,Webcam,6.0,$630.83
+ORD-10495,2025-12-18,North,Online,Monitor,1.0,$308.89
+ORD-10596,2025-12-18,West,Online,Monitor,9.0,"$2,664.15"
+ORD-10047,2025-12-19,South,Retail,Headset,3.0,$379.28
+ORD-10306,2025-12-19,East,Online,Monitor,10.0,"$3,093.31"
+ORD-10322,2025-12-19,SOUTH ,Retail,Headset,4.0,$411.28
+ORD-10582,2025-12-19,South,Retail,Headset,8.0,$988.98
+ORD-10385,2025-12-20, east,Online,Webcam,5.0,$489.85
+ORD-10217,2025-12-21, south,Partner,Monitor,7.0,"$2,480.96"
+ORD-10468,2025-12-21,West,Online,Keyboard,1.0,$86.08
+ORD-10291,2025-12-23,North,Partner,Laptop,1.0,"$1,486.62"
+ORD-10462,2025-12-23,WEST ,Retail,Keyboard,1.0,$91.24
+ORD-10551,2025-12-23,North,Retail,Headset,6.0,$739.90
+ORD-10562,2025-12-23,East,Partner,Headset,6.0,$715.47
+ORD-10597,2025-12-23,North,Partner,Monitor,8.0,"$2,769.62"
+ORD-10076,2025-12-24,West,Online,Monitor,9.0,"$2,845.96"
+ORD-10190,2025-12-24,South,Partner,Monitor,6.0,"$2,109.43"
+ORD-10494,2025-12-24,South,Retail,Webcam,7.0,$706.05
+ORD-10077,2025-12-25, west,Online,Monitor,2.0,$603.35
+ORD-10461,2025-12-26,East,Online,Keyboard,7.0,$600.19
+ORD-10278,2025-12-27,East,Online,Monitor,10.0,"$2,969.86"
+ORD-10157,2025-12-28,South,Retail,Webcam,11.0,"$1,036.28"
+ORD-10357,2025-12-29, west,Partner,Keyboard,8.0,$683.54
+ORD-10391,2025-12-29,North,Retail,Headset,11.0,"$1,364.37"
+ORD-10413,2025-12-30, north,Online,Laptop,8.0,"$12,363.71"
+ORD-10434,2025-12-30,EAST ,Retail,Webcam,3.0,$304.32
+ORD-10127,2025-12-31,West,Retail,Monitor,11.0,"$3,452.77"

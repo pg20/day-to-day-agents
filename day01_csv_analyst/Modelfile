@@ -1,0 +1,7 @@
+# gpt-oss:20b with a bigger context window for the CSV agent.
+# Ollama's default (4096 tokens) is too small for the system prompt, tool
+# schemas and data previews, and it silently drops earlier turns when full.
+# Build once (reuses the same weights, no extra download):
+#   ollama create gpt-oss-csv -f Modelfile
+FROM gpt-oss:20b
+PARAMETER num_ctx 16384

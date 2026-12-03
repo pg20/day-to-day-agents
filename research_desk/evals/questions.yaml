@@ -1,0 +1,91 @@
+# Eval set: questions for AI builders with stable, checkable answers.
+# `facts` are what a good answer must contain. The judge marks each one present or missing.
+- id: transformer
+  question: Who introduced the Transformer architecture, in which paper, and when?
+  facts:
+    - Vaswani et al. (Google) introduced it
+    - The paper is "Attention Is All You Need"
+    - Published in 2017
+- id: mcp
+  question: What is the Model Context Protocol and who created it?
+  facts:
+    - Created by Anthropic
+    - Announced in November 2024
+    - An open standard for connecting AI applications to external tools and data sources
+- id: rag
+  question: What does RAG stand for in LLM applications and where does the term come from?
+  facts:
+    - Retrieval-Augmented Generation
+    - Introduced by Lewis et al. in 2020
+    - Came from Facebook AI Research (Meta)
+- id: react
+  question: What is the ReAct prompting pattern for agents?
+  facts:
+    - Interleaves reasoning traces with actions (tool calls)
+    - Proposed by Yao et al.
+    - Published in 2022 (Princeton and Google)
+- id: lora
+  question: What is LoRA for fine-tuning LLMs and who proposed it?
+  facts:
+    - Low-Rank Adaptation
+    - Freezes pretrained weights and trains small low-rank matrices
+    - Proposed by Hu et al. at Microsoft in 2021
+- id: chinchilla
+  question: What did the Chinchilla scaling paper find about model size and training data?
+  facts:
+    - DeepMind (Hoffmann et al., 2022)
+    - Models were undertrained; parameters and tokens should scale equally
+    - Roughly 20 training tokens per parameter
+- id: swebench
+  question: What is SWE-bench and what does it measure?
+  facts:
+    - Real GitHub issues from popular Python repositories
+    - Models must produce a patch that makes the repository's tests pass
+    - Introduced by Jimenez et al. (Princeton), 2023
+- id: flashattention
+  question: What problem does FlashAttention solve and how?
+  facts:
+    - Exact attention (not an approximation)
+    - IO-aware - reduces reads/writes between GPU HBM and on-chip SRAM via tiling
+    - Introduced by Tri Dao et al. in 2022
+- id: pagedattention
+  question: What is PagedAttention in vLLM?
+  facts:
+    - Manages the KV cache in fixed-size blocks/pages like OS virtual memory
+    - Reduces KV cache memory waste/fragmentation, enabling larger batches
+    - From UC Berkeley (Kwon et al., 2023)
+- id: constitutional
+  question: What is Constitutional AI?
+  facts:
+    - An Anthropic method from 2022
+    - Trains a model to be harmless using a set of written principles (a constitution)
+    - Uses AI feedback (RLAIF) instead of human labels for harmlessness
+- id: humaneval
+  question: What is the HumanEval benchmark?
+  facts:
+    - Released by OpenAI in 2021 (Codex paper)
+    - 164 hand-written Python programming problems
+    - Scored with pass@k using unit tests
+- id: speculative
+  question: How does speculative decoding speed up LLM inference?
+  facts:
+    - A smaller draft model proposes several tokens
+    - The large target model verifies them in parallel in one pass
+    - Output distribution is unchanged (same as the target model)
+- id: mixtral
+  question: How does the Mixtral 8x7B model use mixture of experts?
+  facts:
+    - Released by Mistral AI in December 2023
+    - 8 experts per layer
+    - A router picks 2 experts per token
+- id: ollama-port
+  question: Which port does the Ollama server listen on by default, and how do you change it?
+  facts:
+    - Port 11434
+    - Set the OLLAMA_HOST environment variable
+- id: dpo
+  question: What is Direct Preference Optimization (DPO)?
+  facts:
+    - Aligns models to preference data without a separate reward model or RL loop
+    - Uses a simple classification-style loss on preferred vs rejected responses
+    - Rafailov et al. (Stanford), 2023

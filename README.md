@@ -7,6 +7,12 @@ README, tests and evals.
 |---|---|---|
 | 1 | [CSV Analyst](day01_csv_analyst/) | Ask questions about any CSV in plain English. Runs locally on an open-weight model via Ollama, fixes its own errors, and is scored by an eval with exact ground truth. |
 
+## Projects
+
+| Project | What it is |
+|---|---|
+| [Research Desk](research_desk/) | Deep research agent for daily/weekly LinkedIn content: verified quotes, coverage loop, claim checks, briefs per audience, research library. Claude or local Ollama. |
+
 ## Running an agent
 
 Each folder is self-contained:

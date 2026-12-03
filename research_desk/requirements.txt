@@ -1,0 +1,13 @@
+anthropic>=2.12,<3
+google-genai>=1.68
+httpx>=0.28
+trafilatura>=2.0
+pydantic>=2.12
+python-dotenv>=1.1
+pyyaml>=6.0
+streamlit>=1.67
+fastmcp>=2.0
+pytest>=9.2
+ddgs>=9.0
+pysocks>=1.7
+pypdf>=6.0
